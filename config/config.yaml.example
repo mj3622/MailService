@@ -1,0 +1,20 @@
+server:
+  http_port: 8080
+
+mail:
+  smtp_host: "smtp.example.com"
+  smtp_port: 587
+  smtp_username: "your_email@example.com"
+  smtp_password: "your_password"
+  from_email: "noreply@example.com"
+  from_name: "邮件服务"
+
+security:
+  api_keys:
+    - "your-api-key-1"
+    - "your-api-key-2"
+  jwt_secret: "your-jwt-secret-key-change-in-production"
+  enable_tls: true
+  tls_cert: ""
+  tls_key: ""
+

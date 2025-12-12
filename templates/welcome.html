@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>欢迎注册</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .container {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #ddd;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .welcome-message {
+            background-color: #fff;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+            border-left: 4px solid #2196F3;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #2196F3;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>欢迎加入{{.SystemName}}！</h1>
+        </div>
+        <div class="welcome-message">
+            <h2>亲爱的 {{.Username}}，</h2>
+            <p>感谢您注册{{.SystemName}}！我们很高兴您能加入我们。</p>
+            <p>您的账户已成功创建，现在您可以开始使用{{.SystemName}}的所有功能了。</p>
+            {{if .ActivationLink}}
+            <p>请点击下面的链接激活您的账户：</p>
+            <a href="{{.ActivationLink}}" class="button">激活账户</a>
+            {{end}}
+        </div>
+        <p>如果您有任何问题，请随时联系我们的客服团队。</p>
+        <div class="footer">
+            <p>此邮件由{{.SystemName}}系统自动发送，请勿回复。</p>
+        </div>
+    </div>
+</body>
+</html>
+
